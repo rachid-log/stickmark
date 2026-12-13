@@ -1,0 +1,125 @@
+/* Stickmark site. No external fonts, scripts or trackers.
+   Fonts: Bricolage Grotesque and Caveat, SIL Open Font License 1.1 (fonts/OFL-*.txt), subset to Latin. */
+@font-face {
+  font-family: "Bricolage";
+  src: url("fonts/bricolage-grotesque.woff2") format("woff2");
+  font-weight: 200 800;
+  font-stretch: 75% 100%;
+  font-display: swap;
+}
+@font-face {
+  font-family: "Caveat";
+  src: url("fonts/caveat.woff2") format("woff2");
+  font-weight: 400 700;
+  font-display: swap;
+}
+:root {
+  color-scheme: light dark;
+  --bg: #e9eeeb;
+  --grid: rgba(36, 48, 43, .07);
+  --text: #1f2924;
+  --muted: #55625b;
+  --rule: rgba(36, 48, 43, .16);
+  --link: #1d5fa8;
+  --canary: #ffe66d;
+  --sky: #a9d6ff;
+  --mint: #b5ecc4;
+  --lilac: #d8c4ff;
+  --coral: #ff9f8e;
+  --ink: #2b2519;
+  --code-bg: rgba(36, 48, 43, .08);
+}
+@media (prefers-color-scheme: dark) {
+  :root {
+    --bg: #24302b;
+    --grid: rgba(236, 232, 220, .06);
+    --text: #ece8dc;
+    --muted: #b3b8ad;
+    --rule: rgba(236, 232, 220, .16);
+    --link: #a9d6ff;
+    --code-bg: rgba(236, 232, 220, .1);
+  }
+}
+* { box-sizing: border-box; }
+html { background: var(--bg); }
+body {
+  margin: 0; color: var(--text);
+  font: 17px/1.6 "Bricolage", system-ui, -apple-system, "Segoe UI", Roboto, sans-serif;
+  font-stretch: 96%;
+  background-image: linear-gradient(var(--grid) 1px, transparent 1px), linear-gradient(90deg, var(--grid) 1px, transparent 1px);
+  background-size: 40px 40px;
+  -webkit-font-smoothing: antialiased;
+}
+a { color: var(--link); text-underline-offset: 3px; }
+a:focus-visible, button:focus-visible { outline: 3px solid var(--link); outline-offset: 3px; border-radius: 3px; }
+.wrap { max-width: 1040px; margin: 0 auto; padding: 0 24px; }
+.prose { max-width: 680px; }
+
+header.site { display: flex; flex-wrap: wrap; align-items: center; justify-content: space-between; gap: 10px 16px; padding: 26px 0 10px; }
+.brand { display: flex; align-items: center; gap: 12px; color: var(--text); text-decoration: none; font-weight: 760; font-stretch: 86%; font-size: 26px; letter-spacing: -.01em; }
+.brand img { width: 44px; height: 44px; }
+nav.site { display: flex; gap: 22px; font-size: 16px; }
+nav.site a { color: var(--text); text-decoration: none; }
+nav.site a[aria-current="page"] { text-decoration: underline; text-decoration-thickness: 2px; }
+nav.site a:hover { text-decoration: underline; }
+
+/* the paper sticky */
+.sticky {
+  position: relative; display: inline-block; color: var(--ink);
+  background: var(--c, var(--canary));
+  background-image: linear-gradient(180deg, rgba(255, 255, 255, .3), rgba(255, 255, 255, 0) 30%);
+  clip-path: polygon(0 0, 100% 0, 100% calc(100% - 20px), calc(100% - 20px) 100%, 0 100%);
+  padding: 16px 30px 18px 22px;
+}
+.sticky::after { content: ""; position: absolute; right: 0; bottom: 0; width: 20px; height: 20px; background: linear-gradient(to top left, transparent 50%, rgba(70, 45, 0, .22) 50%, rgba(255, 255, 255, .25)); }
+.lift { filter: drop-shadow(0 10px 14px rgba(0, 0, 0, .22)) drop-shadow(0 2px 2px rgba(0, 0, 0, .15)); }
+.tilt-l { transform: rotate(-1.6deg); }
+.tilt-r { transform: rotate(1.2deg); }
+.hand { font-family: "Caveat", cursive; }
+
+.hero { display: grid; grid-template-columns: minmax(0, 1fr); gap: 18px; padding: 34px 0 20px; }
+.hero h1 { margin: 0; font-size: clamp(34px, 5.4vw, 58px); line-height: 1.02; font-weight: 760; font-stretch: 84%; letter-spacing: -.02em; }
+.hero .lede { font-size: 20px; max-width: 620px; margin: 10px 0 0; color: var(--text); }
+.store-spot { display: flex; align-items: center; gap: 18px; flex-wrap: wrap; margin-top: 14px; }
+.store-spot .sticky { --c: var(--sky); font-weight: 680; }
+.store-spot .note { font-size: 26px; color: var(--muted); }
+
+.feature { display: grid; grid-template-columns: 1fr; gap: 14px; margin: 46px 0; }
+.feature img { width: 100%; height: auto; display: block; border-radius: 10px; box-shadow: 0 18px 40px -20px rgba(0, 0, 0, .55); }
+.feature h2 { margin: 0 0 8px; font-size: 28px; line-height: 1.15; font-weight: 720; font-stretch: 88%; }
+.feature p { margin: 0; color: var(--muted); max-width: 640px; }
+
+h2.section { font-size: 30px; font-weight: 740; font-stretch: 88%; margin: 54px 0 12px; }
+table.keys { border-collapse: collapse; width: 100%; max-width: 620px; }
+table.keys td { padding: 9px 4px; border-bottom: 1px solid var(--rule); vertical-align: top; }
+table.keys td:first-child { width: 120px; }
+kbd { font: 650 14px/1 "Bricolage", system-ui, sans-serif; padding: 4px 8px 5px; border-radius: 6px; background: var(--code-bg); border-bottom: 2px solid var(--rule); white-space: nowrap; }
+code { background: var(--code-bg); padding: 1px 5px; border-radius: 4px; font-size: .92em; }
+
+.page { padding-top: 34px; }
+.page h1 { font-size: clamp(32px, 4.6vw, 46px); line-height: 1.05; font-weight: 760; font-stretch: 84%; margin: 0; letter-spacing: -.015em; }
+.page .dated { color: var(--muted); margin: 18px 0 26px; }
+.page h2 { font-size: 23px; font-weight: 720; font-stretch: 90%; margin: 34px 0 6px; }
+.page ul { padding-left: 22px; }
+.page li { margin: 4px 0; }
+.summary { --c: var(--mint); margin: 8px 0 10px; max-width: 640px; }
+.summary p { margin: 0; }
+
+footer.site { margin: 70px 0 0; padding: 22px 0 40px; border-top: 1px solid var(--rule); color: var(--muted); font-size: 15px; display: flex; flex-wrap: wrap; gap: 8px 22px; }
+footer.site a { color: var(--muted); }
+
+@media (min-width: 860px) {
+  .feature { grid-template-columns: 300px 1fr; align-items: start; gap: 30px; }
+  .feature .text { padding-top: 8px; }
+}
+@media (prefers-reduced-motion: no-preference) {
+  .store-spot .sticky { transition: transform .2s; }
+}
+
+@media (max-width: 480px) {
+  nav.site { gap: 16px; font-size: 15px; }
+  .brand { font-size: 22px; }
+  .brand img { width: 36px; height: 36px; }
+}
+/* links written on paper keep ink colours in both themes */
+.sticky a { color: #17477d; }

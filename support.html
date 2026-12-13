@@ -1,0 +1,67 @@
+<!doctype html>
+<html lang="en">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<title>Support · Stickmark</title>
+<meta name="description" content="Help for Stickmark: common fixes and how to report a problem.">
+<link rel="icon" href="favicon.png" type="image/png">
+<link rel="stylesheet" href="site.css">
+</head>
+<body>
+<div class="wrap">
+  <header class="site">
+    <a class="brand" href="./"><img src="img/stickmark-128.png" alt="" width="44" height="44">Stickmark</a>
+    <nav class="site" aria-label="Site">
+      <a href="./">Home</a>
+      <a href="privacy.html">Privacy</a>
+      <a href="support.html" aria-current="page">Support</a>
+    </nav>
+  </header>
+
+  <main class="page prose">
+    <h1>Support</h1>
+    <p class="dated">Something not working? Try the fixes below first. If it still fails, report it.</p>
+
+    <div class="lift"><div class="sticky summary" style="--c: var(--sky)"><p>Report a problem or ask a question at <a href="https://github.com/rachid-log/stickmark/issues">github.com/rachid-log/stickmark/issues</a>. Say what you did, what you expected and what happened, and your Chrome version. Issues are public, so leave out personal information.</p></div></div>
+
+    <h2>The notes or markers do not show</h2>
+    <ul>
+      <li>Reload the YouTube tab. A tab that was open before Stickmark was installed or updated does not have it yet.</li>
+      <li>Markers sit just above the time bar and hide together with YouTube's controls. Move the mouse over the video to bring them back.</li>
+      <li>Press <kbd>Alt+H</kbd>, or check Options → "Show markers on the time bar". Markers may simply be switched off.</li>
+      <li>During an ad and on live streams, Stickmark stays out of the way on purpose: no notes, no markers, no saved position.</li>
+    </ul>
+
+    <h2>A shortcut does nothing</h2>
+    <ul>
+      <li>Shortcuts are ignored while you type in a text box, such as YouTube's search or a comment.</li>
+      <li>Open the options (right-click the Stickmark icon → Options) and set another key: click the shortcut, press the new keys. Some combinations belong to Chrome or to your system and never reach the page; the options page tells you when it refuses one.</li>
+      <li>"Reset to defaults" brings back <kbd>Alt+N</kbd>, <kbd>Alt+B</kbd>, <kbd>Alt+K</kbd>, <kbd>Alt+J</kbd>, <kbd>Alt+R</kbd>, <kbd>Alt+U</kbd> and <kbd>Alt+H</kbd>.</li>
+    </ul>
+
+    <h2>"You left off at" does not appear</h2>
+    <ul>
+      <li>A visit counts only after about 20 seconds of real playback, so opening a video by mistake does not overwrite your place.</li>
+      <li>The message shows only when the video opens more than 15 seconds away from where you stopped. <kbd>Alt+R</kbd> jumps there at any time.</li>
+    </ul>
+
+    <h2>Move your notes to another computer or Chrome profile</h2>
+    <ol>
+      <li>In the old place: Options → Export all to a file.</li>
+      <li>Install Stickmark in the new place.</li>
+      <li>There: Options → Import from a file, and pick the file. Import merges and deletes nothing.</li>
+    </ol>
+
+    <h2>Back up your notes</h2>
+    <p>Your notes live only in your browser, and removing the extension deletes them. Export from time to time and keep the file somewhere safe.</p>
+  </main>
+
+  <footer class="site">
+    <span>Stickmark is not affiliated with or endorsed by YouTube or Google.</span>
+    <a href="./">Home</a>
+    <a href="privacy.html">Privacy</a>
+  </footer>
+</div>
+</body>
+</html>

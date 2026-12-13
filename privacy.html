@@ -1,0 +1,79 @@
+<!doctype html>
+<html lang="en">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<title>Privacy policy · Stickmark</title>
+<meta name="description" content="Stickmark keeps your notes in your own browser and sends nothing anywhere.">
+<link rel="icon" href="favicon.png" type="image/png">
+<link rel="stylesheet" href="site.css">
+</head>
+<body>
+<div class="wrap">
+  <header class="site">
+    <a class="brand" href="./"><img src="img/stickmark-128.png" alt="" width="44" height="44">Stickmark</a>
+    <nav class="site" aria-label="Site">
+      <a href="./">Home</a>
+      <a href="privacy.html" aria-current="page">Privacy</a>
+      <a href="support.html">Support</a>
+    </nav>
+  </header>
+
+  <main class="page prose">
+    <h1>Privacy policy</h1>
+    <p class="dated">Last updated 13 December 2026. Applies to the Stickmark extension for Google Chrome, version 1.1.0 and later.</p>
+
+    <div class="lift"><div class="sticky summary"><p>Stickmark keeps everything in your own browser. It sends nothing to anyone: there is no server, no account, no analytics, no advertising and no tracking.</p></div></div>
+
+    <h2>What Stickmark stores</h2>
+    <p>For each YouTube video where you write a note, or watch for more than about 20 seconds:</p>
+    <ul>
+      <li>the video's id (the code after <code>v=</code> in its address), its title, its channel name and its length;</li>
+      <li>your notes: the time in the video, the text you wrote, the colour, and when you created and last changed it;</li>
+      <li>where you stopped watching: up to the last five positions, each with its date and time.</li>
+    </ul>
+    <p>It also stores your settings: your shortcuts and four on/off choices.</p>
+
+    <h2>Where it is stored</h2>
+    <p>In Chrome's extension storage (<code>chrome.storage.local</code>) on your computer, inside your Chrome profile. It is not synced to other devices by Stickmark and is not copied anywhere else.</p>
+
+    <h2>What is sent, and to whom</h2>
+    <p>Nothing. Stickmark makes no network requests. Its own pages (the toolbar popup and the options page) are set to block network connections. It contains no analytics, no crash reporting, no ads and no third-party code, and it loads no code from the internet.</p>
+
+    <h2>What it reads on YouTube</h2>
+    <p>Stickmark runs only on <code>https://www.youtube.com/</code>. On a video page it reads what it needs to place your notes: the video's id, title, channel name, length, the current playback position and the chapter list. It does not read your YouTube account, your watch history, comments, or any other site.</p>
+    <p>One small part of Stickmark runs inside the YouTube page itself, because only from there can it ask the video player to jump to a time, pause or play, and read which video and which chapters are loaded. It does nothing else.</p>
+
+    <h2>Permissions</h2>
+    <ul>
+      <li><strong>storage</strong>: to save your notes, positions and settings in your browser.</li>
+      <li><strong>Access to www.youtube.com</strong>: to show your notes on the video's time bar there. It has no access to any other website.</li>
+    </ul>
+
+    <h2>Export, import and deleting your data</h2>
+    <ul>
+      <li><strong>Export</strong>: Options → Export all to a file. Chrome saves a JSON file where you choose. That file is yours; Stickmark does not send it anywhere.</li>
+      <li><strong>Import</strong>: Options → Import from a file. It merges the file into what you have and deletes nothing.</li>
+      <li><strong>Delete one video's data</strong>: open the Stickmark popup and press the bin icon next to the video.</li>
+      <li><strong>Delete one note</strong>: in the notes panel on the video, or from the note itself.</li>
+      <li><strong>Delete everything</strong>: remove the extension at <code>chrome://extensions</code>. Chrome then deletes all of its stored data. Export first if you want to keep your notes.</li>
+    </ul>
+
+    <h2>Children</h2>
+    <p>Stickmark collects no personal information from anyone, including children.</p>
+
+    <h2>Changes</h2>
+    <p>If this policy changes, the new version will be posted on this page with a new date. A change that sends any data anywhere would be explained here before it ships.</p>
+
+    <h2>Questions</h2>
+    <p>Open an issue at <a href="https://github.com/rachid-log/stickmark/issues">github.com/rachid-log/stickmark/issues</a>. Issues are public: please do not post personal information there.</p>
+  </main>
+
+  <footer class="site">
+    <span>Stickmark is not affiliated with or endorsed by YouTube or Google.</span>
+    <a href="./">Home</a>
+    <a href="support.html">Support</a>
+  </footer>
+</div>
+</body>
+</html>
