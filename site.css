@@ -83,6 +83,8 @@ nav.site a:hover { text-decoration: underline; }
 .store-spot { display: flex; align-items: center; gap: 18px; flex-wrap: wrap; margin-top: 14px; }
 .store-spot .sticky { --c: var(--sky); font-weight: 680; }
 .store-spot .note { font-size: 26px; color: var(--muted); }
+.store-link { display: inline-block; text-decoration: none; cursor: pointer; }
+.store-link:hover .sticky, .store-link:focus-visible .sticky { text-decoration: underline; text-decoration-thickness: 2px; text-underline-offset: 4px; }
 
 .feature { display: grid; grid-template-columns: 1fr; gap: 14px; margin: 46px 0; }
 .feature img { width: 100%; height: auto; display: block; border-radius: 10px; box-shadow: 0 18px 40px -20px rgba(0, 0, 0, .55); }
@@ -114,6 +116,7 @@ footer.site a { color: var(--muted); }
 }
 @media (prefers-reduced-motion: no-preference) {
   .store-spot .sticky { transition: transform .2s; }
+  .store-link:hover .sticky, .store-link:focus-visible .sticky { transform: translateY(-3px); }
 }
 
 @media (max-width: 480px) {
