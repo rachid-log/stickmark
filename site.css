@@ -126,3 +126,17 @@ footer.site a { color: var(--muted); }
 }
 /* links written on paper keep ink colours in both themes */
 .sticky a { color: #17477d; }
+
+/* guide page */
+.guide h3 { font-size: 19px; font-weight: 700; font-stretch: 92%; margin: 26px 0 4px; }
+.guide .prose, .guide ul, .guide ol { max-width: 680px; }
+.toc { display: flex; flex-wrap: wrap; gap: 6px 18px; margin: 18px 0 6px; font-size: 15px; }
+ol.steps { padding-left: 24px; }
+ol.steps li { margin: 8px 0; padding-left: 4px; }
+figure.shot { margin: 22px 0 8px; max-width: 820px; }
+figure.shot img { width: 100%; height: auto; display: block; border-radius: 10px; box-shadow: 0 18px 40px -20px rgba(0, 0, 0, .55); }
+figure.shot figcaption { color: var(--muted); font-size: 15px; margin-top: 8px; }
+dl.faq { max-width: 680px; margin: 0; }
+dl.faq dt { font-weight: 700; margin-top: 16px; }
+dl.faq dd { margin: 2px 0 0; color: var(--muted); }
+.guide .store-spot { margin-top: 40px; }
